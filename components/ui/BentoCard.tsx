@@ -40,6 +40,7 @@ export function BentoCard({
       }}
       whileHover={{
         scale: 1.015,
+        boxShadow: `0 8px 32px ${glowMap[glowColor]}, 0 0 0 1px ${glowMap[glowColor].replace("0.15", "0.3")}`,
         transition: { type: "spring", stiffness: 300, damping: 20 },
       }}
       className={cn(
@@ -48,14 +49,6 @@ export function BentoCard({
         fullHeight && "h-full",
         className
       )}
-      style={{
-        boxShadow: `0 0 0 0 ${glowMap[glowColor]}`,
-      }}
-      whileHover={{
-        scale: 1.015,
-        boxShadow: `0 8px 32px ${glowMap[glowColor]}, 0 0 0 1px ${glowMap[glowColor].replace("0.15", "0.3")}`,
-        transition: { type: "spring", stiffness: 300, damping: 20 },
-      }}
     >
       {children}
     </motion.article>
